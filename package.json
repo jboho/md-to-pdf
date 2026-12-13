@@ -85,5 +85,25 @@
     "tailwindcss": "^4.1.4",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "tar": "^8.1.8",
+    "app-builder-lib": {
+      "minimatch": "^11.0.13",
+      "dir-compare": {
+        "minimatch": "^3.0.5"
+      },
+      "filelist": {
+        "minimatch": "^5.0.1"
+      },
+      "glob@^7.1.6": {
+        "minimatch": "^3.1.1"
+      },
+      "@electron/universal": {
+        "minimatch": "^9.0.3"
+      }
+    },
+    "@electron/asar": "^4.3.4",
+    "node-gyp": "^13.2.0"
   }
 }
